@@ -1,2 +1,2 @@
 # myfirst-repo
-this is my first
+This is my first GitHub project
